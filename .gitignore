@@ -222,3 +222,15 @@ Content/Realistic_Starter_VFX_Pack_Vol2/
 Content/SCK_Casual01/
 Content/Megascans/
 Content/MSPresets/
+
+# Mixamo animations (not redistributable)
+Content/Characters/Player/Animations/Animation/Melee/
+Content/Characters/Player/Animations/Animation/Unarmed/
+Content/Characters/Player/Animations/Animation/RunBackwardRight_UE.uasset
+Content/Characters/Player/Animations/Animation/RunForwardLeft_UE.uasset
+
+# Animation Starter Pack clips (Fab, not redistributable)
+Content/Characters/Player/Animations/Animation/Jump/
+Content/Characters/Player/Animations/AimOffset/Aim_Down.uasset
+Content/Characters/Player/Animations/AimOffset/Aim_Forward.uasset
+Content/Characters/Player/Animations/AimOffset/Aim_Up.uasset
