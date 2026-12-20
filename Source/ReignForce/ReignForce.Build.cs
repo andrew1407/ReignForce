@@ -25,6 +25,7 @@ public class ReignForce : ModuleRules
 			"CommonUI",				// Menus: activatable widgets, input routing (back & click actions)
 			"CommonInput",
 			"DeveloperSettings",
+			"CascadeRuntime",		// UParticleSystem (Cascade moved to a plugin in UE 5.9)
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] { "AIModule", "NavigationSystem", "MoviePlayer", "PhysicsCore", "GameplayTags" });

@@ -8,6 +8,7 @@
 #include "Components/DecalComponent.h"
 #include "Components/PrimitiveComponent.h"
 #include "GameFramework/Pawn.h"
+#include "CascadeFunctionLibrary.h"
 #include "Particles/ParticleSystem.h"
 #include "Particles/ParticleSystemComponent.h"
 #include "PhysicalMaterials/PhysicalMaterial.h"
@@ -37,7 +38,7 @@ bool UImpactEffectsLibrary::SpawnSurfaceImpact(const UObject* WorldContextObject
     const FSurfaceImpactEffect& Effect = ImpactEffects->GetEffect(Surface);
     const FVector Normal = Hit.ImpactNormal.GetSafeNormal();
 
-    if (IsValid(Effect.Particles)) UGameplayStatics::SpawnEmitterAtLocation(
+    if (IsValid(Effect.Particles)) UCascadeFunctionLibrary::SpawnEmitterAtLocation(
         World,
         Effect.Particles,
         Hit.ImpactPoint,

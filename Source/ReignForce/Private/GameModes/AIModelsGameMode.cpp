@@ -117,7 +117,7 @@ void AAIModelsGameMode::OnNetworkRunnerResult_Implementation(const TArray<float>
     {
         if (GEngine) GEngine->AddOnScreenDebugMessage(-1, 15.0f, bSuccess ? FColor::Green : FColor::Red,
             FString::Printf(TEXT("NetworkRunner: %s; bSuccess: %d; Querier: %s; Command: %d"),
-            *GetNameSafe(NetworkRunner), bSuccess, *GetNameSafe(Querier), Command)
+            *GetNameSafe(NetworkRunner), bSuccess, *GetNameSafe(Querier), static_cast<int32>(Command))
         );
     }
 }

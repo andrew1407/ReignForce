@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "5.9",
 	"Category": "Third-Person Shooter",
 	"Description": "Third-Person Shooter with reinforcement learning enemies' AI approach",
 	"Modules": [
@@ -33,4 +33,4 @@
 			"Enabled": true
 		}
 	]
-}
+}

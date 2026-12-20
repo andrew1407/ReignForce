@@ -10,6 +10,7 @@
 #include "Components/BoxComponent.h"
 #include "Components/AudioComponent.h"
 
+#include "CascadeFunctionLibrary.h"
 #include "Particles/ParticleSystem.h"
 #include "Particles/ParticleSystemComponent.h"
 
@@ -151,7 +152,7 @@ UAudioComponent* AMeleeWeapon::PlayOnHitSound() const
 
 UParticleSystemComponent* AMeleeWeapon::SpawnHitTargetEffect() const
 {
-    return !IsValid(HitTargetEffect) ? nullptr : UGameplayStatics::SpawnEmitterAtLocation(
+    return !IsValid(HitTargetEffect) ? nullptr : UCascadeFunctionLibrary::SpawnEmitterAtLocation(
         GetWorld(),
         HitTargetEffect,
         GetActorLocation(),

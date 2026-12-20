@@ -10,6 +10,7 @@
 #include "Camera/CameraComponent.h"
 #include "Components/AudioComponent.h"
 
+#include "CascadeFunctionLibrary.h"
 #include "Particles/ParticleSystem.h"
 #include "Particles/ParticleSystemComponent.h"
 
@@ -96,7 +97,7 @@ int32 AFirearmsWeapon::RefillAmmo(int32 AmmoToRefill, bool bSaveRest)
 
 UParticleSystemComponent* AFirearmsWeapon::SpawnShootEffect(const FName& Socket, const FVector& Location, const FRotator& Rotation) const
 {
-    return !IsValid(ShootingEffect) ? nullptr : UGameplayStatics::SpawnEmitterAttached(
+    return !IsValid(ShootingEffect) ? nullptr : UCascadeFunctionLibrary::SpawnEmitterAttached(
 		ShootingEffect,
 		SkeletalMeshComponent,
 		Socket, // The name of the socket on the parent component to attach to.
@@ -110,7 +111,7 @@ UParticleSystemComponent* AFirearmsWeapon::SpawnShootEffect(const FName& Socket,
 
 UParticleSystemComponent* AFirearmsWeapon::SpawnHitEffect(const FHitResult& HitResult) const
 {
-    return !IsValid(HitEffect) ? nullptr : UGameplayStatics::SpawnEmitterAtLocation(
+    return !IsValid(HitEffect) ? nullptr : UCascadeFunctionLibrary::SpawnEmitterAtLocation(
         GetWorld(),
         HitEffect,
         HitResult.ImpactPoint,
@@ -123,7 +124,7 @@ UParticleSystemComponent* AFirearmsWeapon::SpawnHitEffect(const FHitResult& HitR
 
 UParticleSystemComponent* AFirearmsWeapon::SpawnHitTargetEffect(const FHitResult& HitResult) const
 {
-    return !IsValid(HitTargetEffect) ? nullptr : UGameplayStatics::SpawnEmitterAtLocation(
+    return !IsValid(HitTargetEffect) ? nullptr : UCascadeFunctionLibrary::SpawnEmitterAtLocation(
         GetWorld(),
         HitTargetEffect,
         HitResult.ImpactPoint,

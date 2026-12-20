@@ -7,13 +7,13 @@
 </p>
 
 <p>
-  <a href="https://www.unrealengine.com"><img src="https://img.shields.io/badge/Unreal%20Engine-5.8-313131?logo=unrealengine&logoColor=white" alt="Unreal Engine 5.8" /></a>
+  <a href="https://www.unrealengine.com"><img src="https://img.shields.io/badge/Unreal%20Engine-5.9-313131?logo=unrealengine&logoColor=white" alt="Unreal Engine 5.9" /></a>
   <a href="https://github.com/Andrew1407/ReignForce/releases"><img src="https://img.shields.io/github/v/release/Andrew1407/ReignForce?label=release" alt="Release" /></a>
 </p>
 
 ## Description
 
-This UE 5.8 project is a third-person shooter game using reinforcement learning to train enemy AI. It is a practical part of the **[master's thesis](https://ela.kpi.ua/items/944163bd-9528-4faf-b506-f0f11145addc)**.
+This UE 5.9 project is a third-person shooter game using reinforcement learning to train enemy AI. It is a practical part of the **[master's thesis](https://ela.kpi.ua/items/944163bd-9528-4faf-b506-f0f11145addc)**.
 
 There's two game modes to handle reinforcement learning using **[AICommandsStrategy](./Source/ReignForce/Public/ReinforcementLearning/Interfaces/AICommandsStrategy.h)** interface to request a predicted command for enemy AI:
 
